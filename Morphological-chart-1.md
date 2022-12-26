@@ -1,8 +1,8 @@
 
 Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4
 -- | -- | -- | -- | -- | --
-1 | Display | android app ![image](https://user-images.githubusercontent.com/119516907/209521209-21dddd76-0cb3-4c89-bbdf-dd3875b4f107.png) | LED display ![image](https://user-images.githubusercontent.com/119516907/209521377-6b088143-d7a2-40ee-b491-fec84da8b90e.png) | LCD  display ![image](https://user-images.githubusercontent.com/119516907/209521503-fafb3ffb-f733-4551-800a-72ea318dd29d.png) |  
-2 | Sensing the notes | pitch detector | angle sensor |   |  
-3 | cause of sound | striker | drum sticks | rotation of pitch pipe | movement of motor
-4 | entering input | android app | LED display | LCD  display | LED buttons
+1| Display | android app ![image](https://user-images.githubusercontent.com/119516907/209521209-21dddd76-0cb3-4c89-bbdf-dd3875b4f107.png) | LED display ![image](https://user-images.githubusercontent.com/119516907/209521377-6b088143-d7a2-40ee-b491-fec84da8b90e.png) | LCD  display ![image](https://user-images.githubusercontent.com/119516907/209521503-fafb3ffb-f733-4551-800a-72ea318dd29d.png) | led buttons ![image](https://user-images.githubusercontent.com/119516907/209557638-dc4d6ffa-c4e3-47f0-a1f2-e88eba65e2e5.png)
+2 | Sensing the notes | pitch detector ![image](https://user-images.githubusercontent.com/119516907/209558943-7839f61b-b49e-4907-8ce1-3e6ee38361fe.png) | angle sensor ![image](https://user-images.githubusercontent.com/119516907/209559129-8be39cb5-3c8d-4985-bdf3-0f4cd7e17759.png) |   |  
+3 | playing the xylophone notes | striker ![image](https://user-images.githubusercontent.com/119516907/209558254-3dd1d2a9-2ded-47ed-84c1-34e86bcd11e0.png) | drum striker ![image](https://user-images.githubusercontent.com/119516907/209558470-fbbfddda-ef4e-406c-a6f5-2f64b5b242e2.png) |  | 
+4 | entering input | android app ![image](https://user-images.githubusercontent.com/119516907/209557731-0093a7c1-e1ea-4d46-929d-b27b45b65a7b.png)  | LED display ![image](https://user-images.githubusercontent.com/119516907/209557800-e4b20bff-756d-42e2-b87b-be67ab7ff190.png) | LCD  display ![image](https://user-images.githubusercontent.com/119516907/209557878-d39d7622-e61c-4a90-aed5-75bb67903f36.png) | LED buttons ![image](https://user-images.githubusercontent.com/119516907/209557943-417afc20-f0fd-4dd9-a19c-5e0cddcd6712.png)
 
