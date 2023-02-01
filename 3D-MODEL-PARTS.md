@@ -1,17 +1,22 @@
 KEYBOARD PLATES
-![IMG_20230126_153355](https://user-images.githubusercontent.com/119516907/215839769-f83f4210-e3a4-456c-ac78-bd0aefc5d92e.jpg)
+![IMG_20230201_134057](https://user-images.githubusercontent.com/119516907/215987665-009f8327-e9d1-4264-bd75-a7c39b254a0b.JPG)
+
 
 SERVO MOTOR 
-![IMG_20230126_153430](https://user-images.githubusercontent.com/119516907/215840071-05a84c44-01e9-4027-a34c-5eed2e261cbd.jpg)
+![IMG_20230201_134043](https://user-images.githubusercontent.com/119516907/215987836-e78b778b-3ec8-4d11-825c-6f2ea239d6fe.JPG)
+
 
 STRIKER
-![IMG_20230126_153303](https://user-images.githubusercontent.com/119516907/215840288-7d430ecb-77eb-411e-b4e4-e6e4a0a7e23a.jpg)
+![IMG_20230201_133909](https://user-images.githubusercontent.com/119516907/215987983-dca3de3d-6ef8-48b3-afdb-c342c488d8ed.JPG)
+
 
 BASE
-![IMG_20230126_153447](https://user-images.githubusercontent.com/119516907/215840433-25f41e06-c054-49ab-8435-f93edda22f6b.jpg)
+![IMG_20230201_134152](https://user-images.githubusercontent.com/119516907/215988030-80dadd67-3959-4cf1-b23a-1f5634be56b4.JPG)
+
 
 SERVO MOTOR HOLDER 
-![IMG_20230126_153412](https://user-images.githubusercontent.com/119516907/215840551-a89008dd-8127-4bee-8077-3cfec15253e0.jpg)
+![IMG_20230201_134025](https://user-images.githubusercontent.com/119516907/215988077-26d9bac9-3a9d-463d-a516-d2f4d02eea84.JPG)
+
 
 
 
