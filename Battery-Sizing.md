@@ -2,7 +2,7 @@
 ----|-----|-----|----|----|
 1 | Servo motor | 1 | 5V | 1400 mA 
 2 | Bluetooth module | 1 | 5V | 50 mA
-3 | Arduino UNO | 5V |80 mA
+3 | Arduino UNO |1| 5V |80 mA
 
 ## for 5V 
 ## current drawn I = 1400+50+80= 1530 mA
