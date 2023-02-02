@@ -17,6 +17,10 @@ BASE
 SERVO MOTOR HOLDER 
 ![IMG_20230201_134025](https://user-images.githubusercontent.com/119516907/215988077-26d9bac9-3a9d-463d-a516-d2f4d02eea84.JPG)
 
+ASSEMBLY 
+![IMG_20230202_133052](https://user-images.githubusercontent.com/119516907/216265881-a7634161-4b74-4bcd-8f16-ab5c6765f3f1.JPG)
+
+
 
 
 
