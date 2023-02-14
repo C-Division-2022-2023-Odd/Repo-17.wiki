@@ -1,8 +1,8 @@
-
-Mass of the body(m)= 2.66g = 0.0026kg
-radius=15 cm=0.15 m
-acceleration due to gravity(g)= 9.8 m/s
-µ= 0.5
+##SERVO MOTOR
+#Mass of the body(m)= 2.66g = 0.0026kg
+#radius=15 cm=0.15 m
+#acceleration due to gravity(g)= 9.8 m/s
+#µ= 0.5
 
 F=m*g
 F=0.0026*9.8
