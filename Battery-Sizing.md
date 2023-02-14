@@ -5,7 +5,7 @@
 3 | Arduino UNO |1| 5V |80 mA
 
 ## for 5V 
-## current drawn I = (4*650)+50+80= 1530 mA
+## current drawn I = (4*650)+50+80= 2730 mA
 ## considering factor of safety i.e. FOS = 1.2
 ## I=2730*1.2 =3276 mA = 3.276 A
 ## For time(t)=3hrs
