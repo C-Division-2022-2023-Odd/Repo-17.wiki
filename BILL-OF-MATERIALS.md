@@ -2,7 +2,7 @@
 
 SL.NO | PART NAME | MATERIAL WITH WHICH PART IS MADE UP OF | DESCRIPTION ABOUT PART | QUANTITY REQUIRED 
 -- | -- | -- | -- | --
-01 | ARDUINO UNO | - | ARDUINO UNO | 1
+01 | ARDUINO MEGA 2560 | - | ARDUINO MEGA 2560 | 1
 02 | KEYBOARD PLATES | STEEL  | (10,1.8,0.5)cm steel plates | 4
 03 | SERVO MOTOR | -  | (2.3,1.2,3)cm | 4
 04 | IR SENSOR | -  | Proximity IR sensor module | 1
